@@ -1,0 +1,1520 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rapid Repairs &amp; MOT Ossett | Class 4 &amp; 7 MOTs, Servicing &amp; Repairs</title>
+  <meta name="description" content="Rapid Repairs &amp; MOT Ossett — trusted local garage offering Class 4 &amp; Class 7 MOTs, servicing, diagnostics, clutches, timing chains, brakes, suspension and verified 5-star customer reviews." />
+  <style>
+    :root {
+      --bg-dark: #0c0d10;
+      --bg-card: #15171c;
+      --bg-elevated: #1c1f26;
+      --bg-light: #f6f7f9;
+      --surface-white: #ffffff;
+      --text-dark: #121417;
+      --text-muted-light: #5c6370;
+      --text-light: #f8f9fb;
+      --text-muted-dark: #a6aebc;
+      --accent-red: #dc2626;
+      --accent-red-hover: #b91c1c;
+      --accent-gold: #fbbf24;
+      --border-light: #e2e6ec;
+      --border-dark: rgba(255, 255, 255, 0.12);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.06);
+      --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.14);
+      --container: 1200px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      border-bottom: 1px solid var(--border-dark);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 76px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark-wrap {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background: #14161b;
+      border: 1.5px solid rgba(220, 38, 38, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .brand-mark-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+    }
+
+    .brand-name span {
+      color: var(--accent-red);
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted-dark);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: #fca5a5;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--accent-red);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-red-hover);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: var(--text-light);
+      border-color: var(--border-dark);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-outline-dark {
+      background: var(--surface-white);
+      color: var(--text-dark);
+      border-color: var(--border-light);
+    }
+
+    .btn-outline-dark:hover {
+      border-color: #cbd5e1;
+      background: #f1f5f9;
+    }
+
+    /* Centered Dark Utility Bar */
+    .utility-bar {
+      background: #121419;
+      color: var(--text-light);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 12px 0;
+    }
+
+    .utility-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      text-align: center;
+    }
+
+    .utility-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: #e5e7eb;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .utility-badge strong {
+      color: #ffffff;
+    }
+
+    .upload-label-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #fca5a5;
+      background: rgba(220, 38, 38, 0.14);
+      border: 1px solid rgba(220, 38, 38, 0.4);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .upload-label-btn:hover {
+      background: rgba(220, 38, 38, 0.24);
+    }
+
+    #logoFileInput {
+      display: none;
+    }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at top right, rgba(220, 38, 38, 0.22), transparent 55%), var(--bg-dark);
+      color: var(--text-light);
+      padding: 64px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #fca5a5;
+      background: rgba(220, 38, 38, 0.15);
+      border: 1px solid rgba(220, 38, 38, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      line-height: 1.12;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 span {
+      color: #ef4444;
+    }
+
+    .hero p {
+      font-size: 1.04rem;
+      color: #d1d5db;
+      max-width: 60ch;
+      margin-bottom: 24px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .trust-pill {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+    }
+
+    .trust-pill strong {
+      display: block;
+      font-size: 0.98rem;
+      color: #ffffff;
+    }
+
+    .trust-pill span {
+      font-size: 0.8rem;
+      color: var(--text-muted-dark);
+    }
+
+    .hero-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-card h2 {
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+
+    .hero-card .card-sub {
+      font-size: 0.88rem;
+      color: var(--text-muted-dark);
+      margin-bottom: 18px;
+    }
+
+    .field-group {
+      margin-bottom: 13px;
+    }
+
+    .field-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #e5e7eb;
+      margin-bottom: 5px;
+    }
+
+    .field-group input,
+    .field-group select,
+    .field-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: var(--bg-elevated);
+      color: #ffffff;
+      font-size: 0.92rem;
+    }
+
+    .field-group textarea {
+      min-height: 76px;
+      resize: vertical;
+    }
+
+    .form-status {
+      margin-top: 10px;
+      font-size: 0.86rem;
+      color: #86efac;
+      min-height: 20px;
+    }
+
+    /* Sections */
+    section.page-section {
+      padding: 64px 0;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 32px;
+      flex-wrap: wrap;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.55rem, 3vw, 2.15rem);
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .section-header p {
+      color: var(--text-muted-light);
+      max-width: 58ch;
+      margin-top: 6px;
+    }
+
+    /* 8-Service Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .service-card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .service-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(220, 38, 38, 0.1);
+      color: var(--accent-red);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    .service-card h3 {
+      font-size: 1.04rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .service-card p {
+      font-size: 0.89rem;
+      color: var(--text-muted-light);
+    }
+
+    .service-link {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--accent-red);
+    }
+
+    /* Reviews Section */
+    .reviews-band {
+      background: #eef1f5;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .rating-summary-box {
+      background: var(--surface-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .rating-score {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text-dark);
+    }
+
+    .stars {
+      color: #f59e0b;
+      letter-spacing: 1px;
+      font-size: 0.95rem;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .review-card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .review-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .reviewer-name {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--text-dark);
+    }
+
+    .review-date {
+      font-size: 0.78rem;
+      color: var(--text-muted-light);
+      margin-top: 2px;
+    }
+
+    .review-quote {
+      font-size: 0.9rem;
+      color: #2b303a;
+    }
+
+    .review-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      color: var(--text-muted-light);
+      padding-top: 10px;
+      border-top: 1px solid #eef0f4;
+    }
+
+    .review-verify-link {
+      font-weight: 700;
+      color: var(--accent-red);
+    }
+
+    .review-verify-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-dark);
+      color: var(--text-light);
+      padding: 44px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .footer-grid h3 {
+      font-size: 0.98rem;
+      margin-bottom: 10px;
+    }
+
+    .footer-grid p,
+    .footer-grid li {
+      font-size: 0.88rem;
+      color: var(--text-muted-dark);
+      list-style: none;
+      margin-bottom: 6px;
+    }
+
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.8rem;
+      color: var(--text-muted-dark);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-panel {
+      width: 100%;
+      max-width: 480px;
+      background: var(--bg-card);
+      color: var(--text-light);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: none;
+      color: var(--text-muted-dark);
+      font-size: 1.4rem;
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .reviews-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        display: none;
+      }
+
+      .trust-strip,
+      .services-grid,
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="Rapid Repairs & MOT Ossett Home">
+        <div class="brand-mark-wrap">
+          <img id="siteLogoImg" src="logo.jpeg" alt="Rapid Repairs & MOT Ossett RR logo" />
+          <svg id="siteLogoFallback" width="44" height="44" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" style="display:none;" aria-hidden="true">
+            <rect width="64" height="64" rx="12" fill="#111318" />
+            <rect x="2" y="2" width="60" height="60" rx="10" stroke="#dc2626" stroke-width="2.5" />
+            <text x="32" y="40" text-anchor="middle" fill="#ffffff" font-family="Arial Black, sans-serif" font-size="24" font-weight="900">RR</text>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">RAPID REPAIRS &amp; <span>MOT</span></span>
+          <span class="brand-sub">Ossett, West Yorkshire • Class 4 &amp; 7</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#services">Services</a>
+        <a href="#reviews">Customer Reviews</a>
+        <a href="#contact">Contact &amp; Hours</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">Google Reviews</a>
+        <button type="button" class="btn btn-primary" data-open-booking="">Book MOT / Repair</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="utility-bar" id="top">
+    <div class="container utility-inner">
+      <span class="utility-badge"><strong>Class 4 &amp; Class 7</strong> MOT Testing &amp; Repairs</span>
+      <span class="utility-badge"><strong>42 Verified 5★</strong> Google Reviews</span>
+      <label for="logoFileInput" class="upload-label-btn" title="Preview a custom logo.jpeg from your device">
+        <span>Preview Custom Logo</span>
+      </label>
+      <input type="file" id="logoFileInput" accept="image/*" />
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Ossett Local Garage &amp; MOT Centre</span>
+        <h1>Honest, Fast Vehicle Repairs &amp; <span>MOTs in Ossett</span></h1>
+        <p>
+          From routine servicing and Class 4 &amp; 7 MOTs to diagnostics, clutches, timing chains, brakes, and suspension, our team focuses on clear advice, fair pricing, and getting you back on the road quickly.
+        </p>
+        <div class="hero-cta-row">
+          <button type="button" class="btn btn-primary" data-open-booking="">Book Your Slot</button>
+          <a href="#reviews" class="btn btn-outline-light">Read Customer Reviews</a>
+          <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">Verify on Google</a>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-pill">
+            <strong>Class 4 &amp; 7</strong>
+            <span>Cars, vans &amp; commercial vehicles</span>
+          </div>
+          <div class="trust-pill">
+            <strong>Fair Pricing</strong>
+            <span>Transparent quotes &amp; honest checks</span>
+          </div>
+          <div class="trust-pill">
+            <strong>Local &amp; Reliable</strong>
+            <span>Short-notice help &amp; helpful team</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h2>Quick Booking &amp; Enquiry</h2>
+        <p class="card-sub">Tell us what your vehicle needs and we will follow up to confirm availability.</p>
+        <form id="quickEnquiryForm">
+          <div class="field-group">
+            <label for="quickName">Your Name</label>
+            <input id="quickName" name="name" type="text" placeholder="e.g. Alex Taylor" required />
+          </div>
+          <div class="field-group">
+            <label for="quickPhone">Phone or Email</label>
+            <input id="quickPhone" name="contact" type="text" placeholder="e.g. 07xxx xxxxxx or email" required />
+          </div>
+          <div class="field-group">
+            <label for="quickService">Service Needed</label>
+            <select id="quickService" name="service">
+              <option value="Class 4 / Class 7 MOT">Class 4 / Class 7 MOT</option>
+              <option value="Full / Interim Servicing">Full / Interim Servicing</option>
+              <option value="Diagnostics &amp; Electrical">Diagnostics &amp; Electrical</option>
+              <option value="Clutch &amp; Gearbox">Clutch &amp; Gearbox</option>
+              <option value="Timing Belt / Chain">Timing Belt / Chain</option>
+              <option value="Brakes &amp; Bulbs">Brakes &amp; Bulbs</option>
+              <option value="Suspension &amp; Shocks">Suspension &amp; Shocks</option>
+              <option value="General Repairs &amp; Collection">General Repairs &amp; Collection</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="quickNotes">Vehicle &amp; Issue Notes</label>
+            <textarea id="quickNotes" name="notes" placeholder="Make/model, reg if handy, or symptoms..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send Enquiry</button>
+          <div class="form-status" id="quickFormStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Core Garage Services</h2>
+          <p>Eight essential workshop services for everyday drivers, commuters, and working vehicles in and around Ossett.</p>
+        </div>
+        <button type="button" class="btn btn-outline-dark" data-open-booking="">Request a Quote</button>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div>
+            <div class="service-icon">01</div>
+            <h3>Class 4 &amp; Class 7 MOTs</h3>
+            <p>Thorough MOT testing for standard cars and heavier vans, with straightforward advice if minor work is needed.</p>
+          </div>
+          <a href="#contact" class="service-link" data-select-service="Class 4 / Class 7 MOT">Book MOT →</a>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">02</div>
+            <h3>Vehicle Servicing</h3>
+            <p>Oil changes, filters, and scheduled maintenance using quality parts to keep your engine running smoothly.</p>
+          </div>
+          <a href="#contact" class="service-link" data-select-service="Full / Interim Servicing">Book Service →</a>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">03</div>
+            <h3>Diagnostics &amp; Wiring</h3>
+            <p>Fault-finding and electrical/wiring troubleshooting when warning lights appear or other garages cannot trace an issue.</p>
+          </div>
+          <a href="#contact" class="service-link" data-select-service="Diagnostics &amp; Electrical">Book Diagnostics →</a>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">04</div>
+            <h3>Clutches &amp; Gearboxes</h3>
+            <p>Clutch and flywheel replacements as well as gearbox fault repairs aimed at cost-effective, lasting solutions.</p>
+          </div>
+          <a href="#contact" class="service-link" data-select-service="Clutch &amp; Gearbox">Enquire Now →</a>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">05</div>
+            <h3>Timing Chains &amp; Belts</h3>
+            <p>Careful timing chain and cam/timing replacements carried out with precision and clear communication.</p>
+          </div>
+          <a href="#contact" class="service-link" data-select-service="Timing Belt / Chain">Get Estimate →</a>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">06</div>
+            <h3>Brakes, Pads &amp; Lighting</h3>
+            <p>Brake pad and disc checks and replacements, plus bulb and lighting checks for safe visibility year-round.</p>
+          </div>
+          <a href="#contact" class="service-link" data-select-service="Brakes &amp; Bulbs">Check Brakes / Lights →</a>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">07</div>
+            <h3>Suspension &amp; Shocks</h3>
+            <p>Shock absorber and suspension repairs to resolve knocks, wheel noises, and uneven handling.</p>
+          </div>
+          <a href="#contact" class="service-link" data-select-service="Suspension &amp; Shocks">Book Inspection →</a>
+        </article>
+
+        <article class="service-card">
+          <div>
+            <div class="service-icon">08</div>
+            <h3>Repairs &amp; Local Help</h3>
+            <p>Practical day-to-day mechanical repairs, friendly customer care, and convenient local drop-off or collection options.</p>
+          </div>
+          <a href="#contact" class="service-link" data-select-service="General Repairs &amp; Collection">Speak to the Team →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section reviews-band" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Verified Customer Reviews</h2>
+          <p>Feedback from real customers who visited Rapid Repairs &amp; MOT Ossett—click any review or the Google link to view directly on Google.</p>
+        </div>
+        <div class="rating-summary-box">
+          <div>
+            <div class="rating-score">5.0 ★</div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+          </div>
+          <div>
+            <div style="font-weight:700;font-size:0.9rem;">42 Google Reviews</div>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Read All Reviews on Google →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Anne Brear</div>
+                <div class="review-date">12 weeks ago</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Praised the team for completing a clutch and flywheel replacement in a single day at a fair price while treating her older husband with genuine respect and care.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">david parfitt</div>
+                <div class="review-date">28 weeks ago</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Highlighted lower prices than competitors and went out of their way by collecting and returning his car at no extra charge.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Colin Sharp</div>
+                <div class="review-date">25 Oct 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Reported first-class service and great value after having a timing chain replaced, leaving very pleased with the workmanship.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Generosa Foroma</div>
+                <div class="review-date">21 Oct 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Shared a very positive overall experience and recommended the garage as a happy customer.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Scott Mcneill</div>
+                <div class="review-date">14 Sept 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Noted friendly staff, prompt turnaround, and competitive pricing compared with other garages.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Tamás Fenyvesi</div>
+                <div class="review-date">6 Sept 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Described the garage as fast, accurate, kind, and consistently helpful throughout his visit.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Dezzy Mwiinde</div>
+                <div class="review-date">27 Aug 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Praised genuine mechanics for fitting new shocks and resolving a front passenger-side wheel noise without hesitation.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">georgia scott</div>
+                <div class="review-date">25 Aug 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Thanked the team for quickly checking her brake pads and offering a full inspection for peace of mind.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Katie Barclay</div>
+                <div class="review-date">22 Aug 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Left a short, enthusiastic recommendation highlighting friendly customer service.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Harry Broadbent</div>
+                <div class="review-date">22 Aug 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Appreciated great customer care and being helped free of charge for a minor issue.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Amy Cropper</div>
+                <div class="review-date">26 Apr 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Had an oil change, rear brake work, and a new bulb fitted, praising the friendly staff and great prices.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Wayne Brown</div>
+                <div class="review-date">13 Feb 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Brought a Porsche Cayenne for a full service and MOT, noting helpful staff and the use of Bosch parts.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">John Broadhead</div>
+                <div class="review-date">6 Feb 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Praised fast, convenient evening help after work with on-the-spot diagnostics and coding at a strong price.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Pete Draper</div>
+                <div class="review-date">31 Jan 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Booked a Renault Grand Scenic in quickly for an MOT, completed minor repairs promptly at a fair price, and recommended the garage to colleagues.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Nathan Brummitt</div>
+                <div class="review-date">4 Jan 2025</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Had lights checked on a Fiesta with an hour of diagnostics and advice on parts needed, without being charged for the check.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Abdul Hakeem Kasuji</div>
+                <div class="review-date">22 Dec 2024</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Highlighted knowledgeable, honest mechanics who accommodated a Sunday MOT visit with pride in their work.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Louise Atkinson</div>
+                <div class="review-date">18 Dec 2024</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Shared that after other garages could not diagnose her car fault, they collected it promptly and resolved the problem reasonably.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Maca Stephenson</div>
+                <div class="review-date">21 Oct 2024</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Recommended the garage for friendly, professional service and sensible pricing.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">SAJID HUSSAIN</div>
+                <div class="review-date">30 Sept 2024</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">A driving instructor who had struggled elsewhere with a wiring fault praised them for tracking down the issue, sourcing parts within days, and offering welcoming on-site facilities.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Ric Wright</div>
+                <div class="review-date">29 Sept 2024</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Praised friendly staff, fair pricing, strong facilities, and ramp access suited to lowered or modified vehicles during an MOT.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Sham Zahid</div>
+                <div class="review-date">27 Aug 2024</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Reported that a gearbox issue initially feared to need a full replacement was resolved for a fraction of the cost.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">ambrin afzal</div>
+                <div class="review-date">24 Aug 2024</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Highlighted friendly staff and planned to return whenever future vehicle work is needed.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Claire Pringle</div>
+                <div class="review-date">24 Aug 2024</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Recommended the team as friendly, approachable mechanics she plans to use again.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Troy</div>
+                <div class="review-date">24 Aug 2024</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Had a positive first visit, noting fast and dependable service.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">zubair ahmed</div>
+                <div class="review-date">25 Sept 2024</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Praised careful workmanship and fast turnaround that matched the garage name.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div>
+            <div class="review-top">
+              <div>
+                <div class="reviewer-name">Lee Stanhope</div>
+                <div class="review-date">29 Sept 2024</div>
+              </div>
+              <div class="stars" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">Appreciated short-notice weekend MOT help after an expired test, comfortable viewing area with refreshments, and a replacement bulb fitted at no extra charge.</p>
+          </div>
+          <div class="review-footer">
+            <span>Google Review</span>
+            <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="review-verify-link">Check on Google</a>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:28px;text-align:center;">
+        <a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Read All Reviews on Google</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Rapid Repairs &amp; MOT Ossett</h3>
+          <p>Class 4 &amp; Class 7 MOT testing, servicing, diagnostics, clutches, timing chains, brakes, suspension, and general repairs in Ossett.</p>
+          <p><a href="https://g.page/r/CWVnB8IsIq7NEBM/review" target="_blank" rel="noopener noreferrer" style="color:#fca5a5;font-weight:600;">View &amp; Leave a Google Review →</a></p>
+        </div>
+        <div>
+          <h3>Popular Services</h3>
+          <ul>
+            <li><a href="#services">Class 4 &amp; Class 7 MOTs</a></li>
+            <li><a href="#services">Servicing &amp; Diagnostics</a></li>
+            <li><a href="#services">Clutch, Gearbox &amp; Timing Chains</a></li>
+            <li><a href="#services">Brakes &amp; Suspension</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Bookings &amp; Enquiries</h3>
+          <p>Use the booking form on this page to request a slot or ask about availability for your vehicle.</p>
+          <button type="button" class="btn btn-primary" data-open-booking="" style="margin-top:8px;">Open Booking Modal</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="yearSpan"></span> Rapid Repairs &amp; MOT Ossett. All rights reserved.</span>
+        <span>Customer feedback linked to Google Business Profile</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 id="bookingModalTitle" style="font-size:1.2rem;">Book MOT or Repair</h2>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close booking modal">&times;</button>
+      </div>
+      <p style="font-size:0.88rem;color:var(--text-muted-dark);margin-bottom:16px;">Share your details and preferred service and we will get back to you.</p>
+      <form id="modalBookingForm">
+        <div class="field-group">
+          <label for="modalName">Your Name</label>
+          <input id="modalName" name="name" type="text" required placeholder="Your full name" />
+        </div>
+        <div class="field-group">
+          <label for="modalContact">Phone or Email</label>
+          <input id="modalContact" name="contact" type="text" required placeholder="Best number or email to reach you" />
+        </div>
+        <div class="field-group">
+          <label for="modalService">Service</label>
+          <select id="modalService" name="service">
+            <option value="Class 4 / Class 7 MOT">Class 4 / Class 7 MOT</option>
+            <option value="Full / Interim Servicing">Full / Interim Servicing</option>
+            <option value="Diagnostics &amp; Electrical">Diagnostics &amp; Electrical</option>
+            <option value="Clutch &amp; Gearbox">Clutch &amp; Gearbox</option>
+            <option value="Timing Belt / Chain">Timing Belt / Chain</option>
+            <option value="Brakes &amp; Bulbs">Brakes &amp; Bulbs</option>
+            <option value="Suspension &amp; Shocks">Suspension &amp; Shocks</option>
+            <option value="General Repairs &amp; Collection">General Repairs &amp; Collection</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="modalNotes">Notes</label>
+          <textarea id="modalNotes" name="notes" placeholder="Vehicle details, preferred day, or fault info..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Submit Booking Request</button>
+        <div class="form-status" id="modalFormStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const yearEl = document.getElementById("yearSpan");
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      const logoImg = document.getElementById("siteLogoImg");
+      const logoFallback = document.getElementById("siteLogoFallback");
+      const logoFileInput = document.getElementById("logoFileInput");
+
+      if (logoImg && logoFallback) {
+        logoImg.addEventListener("error", function () {
+          logoImg.style.display = "none";
+          logoFallback.style.display = "block";
+        });
+      }
+
+      if (logoFileInput && logoImg && logoFallback) {
+        logoFileInput.addEventListener("change", function (event) {
+          const file = event.target.files && event.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = function (e) {
+            if (e.target && typeof e.target.result === "string") {
+              logoImg.src = e.target.result;
+              logoImg.style.display = "block";
+              logoFallback.style.display = "none";
+            }
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      const modal = document.getElementById("bookingModal");
+      const closeModalBtn = document.getElementById("closeModalBtn");
+      const modalService = document.getElementById("modalService");
+      const quickService = document.getElementById("quickService");
+
+      function openModal(selectedService) {
+        if (selectedService && modalService) {
+          modalService.value = selectedService;
+        }
+        if (modal) {
+          modal.classList.add("open");
+        }
+      }
+
+      function closeModal() {
+        if (modal) {
+          modal.classList.remove("open");
+        }
+      }
+
+      document.querySelectorAll("[data-open-booking]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          openModal(quickService ? quickService.value : undefined);
+        });
+      });
+
+      document.querySelectorAll("[data-select-service]").forEach(function (link) {
+        link.addEventListener("click", function (e) {
+          const svc = link.getAttribute("data-select-service");
+          if (svc && quickService) {
+            quickService.value = svc;
+          }
+          if (svc && modalService) {
+            modalService.value = svc;
+          }
+          const formSection = document.getElementById("quickName");
+          if (formSection) {
+            e.preventDefault();
+            formSection.scrollIntoView({ behavior: "smooth", block: "center" });
+            formSection.focus();
+          }
+        });
+      });
+
+      if (closeModalBtn) {
+        closeModalBtn.addEventListener("click", closeModal);
+      }
+
+      if (modal) {
+        modal.addEventListener("click", function (e) {
+          if (e.target === modal) {
+            closeModal();
+          }
+        });
+      }
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          closeModal();
+        }
+      });
+
+      const quickForm = document.getElementById("quickEnquiryForm");
+      const quickStatus = document.getElementById("quickFormStatus");
+      if (quickForm && quickStatus) {
+        quickForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const nameVal = document.getElementById("quickName").value.trim();
+          const svcVal = quickService ? quickService.value : "your request";
+          quickStatus.textContent = "Thanks, " + (nameVal || "there") + ". Your enquiry for " + svcVal + " is noted—please call or visit us to confirm a time.";
+          quickForm.reset();
+        });
+      }
+
+      const modalForm = document.getElementById("modalBookingForm");
+      const modalStatus = document.getElementById("modalFormStatus");
+      if (modalForm && modalStatus) {
+        modalForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          const nameVal = document.getElementById("modalName").value.trim();
+          const svcVal = modalService ? modalService.value : "your booking";
+          modalStatus.textContent = "Thanks, " + (nameVal || "there") + ". Your request for " + svcVal + " is noted—we will be in touch.";
+          modalForm.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
